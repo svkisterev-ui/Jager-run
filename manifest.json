@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "JÄGER RUN",
+  "short_name": "JÄGER RUN",
+  "description": "Снежная аркада от Серёжи",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0d1428",
+  "theme_color": "#0d1428"
+}
