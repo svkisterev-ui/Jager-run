@@ -9,9 +9,11 @@
   },
   "devDependencies": {
     "parcel": "2.12.0",
+    "@parcel/core": "2.12.0",
     "@parcel/transformer-webmanifest": "2.12.0"
   },
   "overrides": {
-    "@lezer/lr": "1.4.13"
+    "@lezer/lr": "1.4.13",
+    "@parcel/core": "2.12.0"
   }
 }
