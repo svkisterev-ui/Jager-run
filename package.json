@@ -1,15 +1,19 @@
 {
-  "name": "javascript",
+  "name": "jager-run",
   "version": "1.0.0",
-  "description": "The JavaScript template",
+  "description": "JÄGER RUN — snowboarding arcade",
   "scripts": {
-    "start": "parcel ./src/index.html",
-    "build": "parcel build ./src/index.html"
+    "start": "parcel ./index.html",
+    "build": "parcel build ./index.html"
   },
   "devDependencies": {
     "parcel": "^2.0.0",
     "babel-eslint": "^10.1.0",
     "eslint": "^7.2.0"
   },
-  "keywords": ["css", "javascript"]
+  "keywords": [
+    "game",
+    "snowboard",
+    "arcade"
+  ]
 }
